@@ -1,5 +1,6 @@
 Welcome to the Win7Gadget wiki!
-
+html FULL SCREEN
+*http://robnyman.github.io/fullscreen/ 
 1. How to use the Jquery in win gadget development
 * http://www.360doc.com/content/14/0613/17/2443267_386332615.shtml
 * https://wenku.baidu.com/view/1c84f12c453610661ed9f4ac.html
