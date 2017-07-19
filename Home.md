@@ -1,7 +1,8 @@
 Welcome to the Win7Gadget wiki!
 
 1. How to use the Jquery in win gadget development
-http://www.360doc.com/content/14/0613/17/2443267_386332615.shtml
+* http://www.360doc.com/content/14/0613/17/2443267_386332615.shtml
+* https://github.com/pdcqjw/
 
 2.Save the project to C:\Users\%user profile%\AppData\Local\Microsoft\Windows Sidebar\Gadgets\
 * \MyWeather.Gadget
